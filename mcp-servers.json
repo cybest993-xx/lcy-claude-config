@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "MCP 服务器配置模板 - 请替换 YOUR_* 占位符为实际值",
+  "mcpServers": {
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory"]
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"]
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_GITHUB_TOKEN"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "YOUR_ALLOWED_DIRECTORY_1",
+        "YOUR_ALLOWED_DIRECTORY_2"
+      ]
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@context7/mcp-server"],
+      "env": {
+        "CONTEXT7_API_KEY": "YOUR_CONTEXT7_API_KEY"
+      }
+    },
+    "firecrawl": {
+      "command": "npx",
+      "args": ["-y", "firecrawl-mcp"],
+      "env": {
+        "FIRECRAWL_API_KEY": "YOUR_FIRECRAWL_API_KEY"
+      }
+    },
+    "supabase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server",
+        "--supabase-url",
+        "YOUR_SUPABASE_URL",
+        "--supabase-key",
+        "YOUR_SUPABASE_SERVICE_KEY"
+      ]
+    },
+    "vercel": {
+      "command": "npx",
+      "args": ["-y", "@vercel/mcp"],
+      "env": {
+        "VERCEL_ACCESS_TOKEN": "YOUR_VERCEL_TOKEN"
+      }
+    },
+    "cloudflare-workers": {
+      "command": "npx",
+      "args": ["-y", "@cloudflare/mcp-server-cloudflare", "workers"],
+      "env": {
+        "CLOUDFLARE_API_TOKEN": "YOUR_CLOUDFLARE_TOKEN",
+        "CLOUDFLARE_ACCOUNT_ID": "YOUR_CLOUDFLARE_ACCOUNT_ID"
+      }
+    },
+    "cloudflare-kv": {
+      "command": "npx",
+      "args": ["-y", "@cloudflare/mcp-server-cloudflare", "kv"],
+      "env": {
+        "CLOUDFLARE_API_TOKEN": "YOUR_CLOUDFLARE_TOKEN",
+        "CLOUDFLARE_ACCOUNT_ID": "YOUR_CLOUDFLARE_ACCOUNT_ID"
+      }
+    },
+    "cloudflare-r2": {
+      "command": "npx",
+      "args": ["-y", "@cloudflare/mcp-server-cloudflare", "r2"],
+      "env": {
+        "CLOUDFLARE_API_TOKEN": "YOUR_CLOUDFLARE_TOKEN",
+        "CLOUDFLARE_ACCOUNT_ID": "YOUR_CLOUDFLARE_ACCOUNT_ID"
+      }
+    },
+    "cloudflare-d1": {
+      "command": "npx",
+      "args": ["-y", "@cloudflare/mcp-server-cloudflare", "d1"],
+      "env": {
+        "CLOUDFLARE_API_TOKEN": "YOUR_CLOUDFLARE_TOKEN",
+        "CLOUDFLARE_ACCOUNT_ID": "YOUR_CLOUDFLARE_ACCOUNT_ID"
+      }
+    },
+    "clickhouse": {
+      "command": "npx",
+      "args": ["-y", "@clickhouse/mcp-server"],
+      "env": {
+        "CLICKHOUSE_HOST": "YOUR_CLICKHOUSE_HOST",
+        "CLICKHOUSE_USER": "YOUR_CLICKHOUSE_USER",
+        "CLICKHOUSE_PASSWORD": "YOUR_CLICKHOUSE_PASSWORD"
+      }
+    },
+    "railway": {
+      "command": "npx",
+      "args": ["-y", "@railway/mcp-server"],
+      "env": {
+        "RAILWAY_API_TOKEN": "YOUR_RAILWAY_TOKEN"
+      }
+    }
+  }
+}

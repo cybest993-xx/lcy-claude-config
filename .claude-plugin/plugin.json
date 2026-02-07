@@ -1,0 +1,36 @@
+{
+  "name": "lcy-claude-config",
+  "version": "1.0.0",
+  "description": "LCY 的 Claude Code 完整配置体系 - 包含 Agent 编排、TDD、安全审查、代码规范等规则",
+  "author": "LCY",
+  "license": "MIT",
+  "rules": [
+    "rules/agents.md",
+    "rules/coding-style.md",
+    "rules/git-workflow.md",
+    "rules/hooks.md",
+    "rules/patterns.md",
+    "rules/performance.md",
+    "rules/security.md",
+    "rules/testing.md"
+  ],
+  "skills": [
+    "skills/openclaw-patterns.md"
+  ],
+  "dependencies": [
+    "everything-claude-code@everything-claude-code",
+    "context7@claude-plugins-official",
+    "mgrep@Mixedbread-Grep"
+  ],
+  "optionalDependencies": [
+    "frontend-design@claude-plugins-official",
+    "typescript-lsp@claude-plugins-official"
+  ],
+  "keywords": [
+    "agent-orchestration",
+    "tdd",
+    "security",
+    "coding-standards",
+    "best-practices"
+  ]
+}

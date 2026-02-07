@@ -1,0 +1,35 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "YOUR_AUTH_TOKEN",
+    "ANTHROPIC_BASE_URL": "YOUR_API_BASE_URL",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-4-5",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-4-5",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-4-5",
+    "ANTHROPIC_MODEL": "claude-sonnet-4-5",
+    "API_TIMEOUT_MS": "300000",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  },
+  "model": "sonnet",
+  "statusLine": {
+    "type": "command",
+    "command": "bunx ccstatusline@latest"
+  },
+  "enabledPlugins": {
+    "context7@claude-plugins-official": true,
+    "everything-claude-code@everything-claude-code": true,
+    "frontend-design@claude-plugins-official": true,
+    "typescript-lsp@claude-plugins-official": true,
+    "mgrep@Mixedbread-Grep": true,
+    "lcy-claude-config@YOUR_MARKETPLACE": true
+  },
+  "extraKnownMarketplaces": {
+    "mgrep": {
+      "source": {
+        "source": "github",
+        "repo": "mixedbread-ai/mgrep",
+        "path": "plugins/mgrep/.claude-plugin/marketplace.json"
+      }
+    }
+  },
+  "language": "中文"
+}
